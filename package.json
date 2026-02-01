@@ -1,0 +1,16 @@
+{
+  "name": "frontend-products",
+  "version": "1.0.0",
+  "description": "Frontend para API de productos con Python + PostgreSQL",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p $PORT -c-1",
+    "dev": "npx http-server . -p 8080 -c-1 -o"
+  },
+  "keywords": ["frontend", "api", "products", "bootstrap"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
